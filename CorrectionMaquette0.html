@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+       #container{
+          width:90%;
+
+          height:50vh;
+
+          border:2px solid blue;
+          border-radius: 24px;
+          margin:20px auto;
+          box-shadow: 5px 5px 4px 7px gray;
+         
+       }
+
+       #section{
+        width:90%;
+        height:200px;
+        background-color: lightblue;
+        border-radius: 15px;
+
+        margin:20px auto;
+        position: relative;/*pour modifier la position de ces elements enfants qui sont positionnés absolute*/
+       }
+       #main{
+        width:90%;
+         margin:20px auto;
+        position: relative;
+
+       }
+     #section h1:first-of-type{
+        position:absolute;
+        top:40px;
+        left:650px;
+      }
+      button{
+          position:absolute;
+          right:-5px;
+          top:-5px;
+          background-color: orange;
+
+          padding:15px;
+          border: none;
+          border-radius:15px;
+      }
+      #main h1,#main p{
+        position:absolute;
+      }
+       #main p{
+        top :50px;
+        left:10px;
+       }
+     #main h1{
+        top:-20px;
+     }
+  
+    </style>
+</head>
+<body>
+   <div id="container">
+     <!--firt element child-->
+     <div id="section">
+        <h1>Lorem, ipsum.</h1>
+        <button>Lorem.</button>
+
+     </div>
+    <div id="main">
+         <h1>Lorem, ipsum dolor.</h1>
+         <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Quas, illum.</p>
+
+    </div>
+
+   </div>
+
+
+
+    
+</body>
+</html>
