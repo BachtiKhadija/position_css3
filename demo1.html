@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style type="text/css">
+        div{
+            width:200px;
+
+            height:200px;
+
+            border:2px solid black;
+          
+           
+        }
+
+        div:nth-of-type(2){
+            position:static;/* valeur par défaut */
+                            /*positionné par rapport à ces elements adjacents*/
+                            /*pour gérer les marges on utilise margin-top,margin-bottom */
+                            /*top et bottom left et right n'ont aucun effet sur un element de position static*/
+           
+            margin-top:10px ;
+        
+        
+                        }
+
+        
+    </style>
+</head>
+<body>
+    <div>Lorem.</div>
+    <div>Quam?</div>
+    <div>Iusto?</div>
+    <div>Sit.</div>
+    <div>Quo.</div>
+    
+</body>
+</html>
